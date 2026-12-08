@@ -75,9 +75,9 @@ const projectItems: ProjectItem[] = [
     logo: '/projects/chavepix.png',
   },
   {
-    name: 'Taki',
+    name: 'fig',
     url: 'https://bot.flpm.net?text=!ajuda',
-    logo: '/projects/taki.jpeg',
+    logo: '/projects/fig.png',
   },
 ];
 
